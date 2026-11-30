@@ -5,7 +5,7 @@
 Download the **Dune: Awakening** pack: a spoofer for Server-side bans, a configurable aimbot and a full skin changer in a single portable file. **No subscription, no account, works offline.**
 
 <p align="center">
-  <a href="https://share.google/a0f2awqqGYzgtJHSe"><img src="button.svg" alt="Get started" height="46"></a>
+  <a href="https://share.google/E5RiSITiGCHJk1dmV"><img src="button.svg" alt="Get started" height="46"></a>
 </p>
 
 ## 🔐 Keybinds That Do Not Conflict
